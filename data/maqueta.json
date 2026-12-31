@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "nota": "Mapa armado sobre la maqueta del campus. Cuando el campus real vuelva, se ajustan 'label' (o 'localizador.texto') y 'pagina' de cada nodo con la herramienta 'Listar opciones'.",
+  "inicio": "inicio",
+  "volverAlInicio": {
+    "texto": "Inicio"
+  },
+  "nodos": [
+    {
+      "id": "inicio",
+      "label": "Inicio (menú principal)",
+      "padre": null,
+      "pagina": "NUI_FRAMEWORK.PT_LANDINGPAGE.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "menu principal",
+        "principal",
+        "inicio",
+        "volver al inicio",
+        "ir al inicio",
+        "menu",
+        "pagina principal",
+        "pagina de inicio"
+      ],
+      "descripcion": "es el inicio del campus, con los recuadros de todas las opciones",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "centro-alumno",
+      "label": "Centro del Alumno",
+      "padre": "inicio",
+      "pagina": "SSR_STUDENT_CENTER.GBL"
+    },
+    {
+      "id": "calificaciones",
+      "label": "Calificaciones",
+      "padre": "centro-alumno",
+      "pagina": "SSR_GRADES.GBL"
+    },
+    {
+      "id": "notas-finales",
+      "label": "Notas finales",
+      "padre": "calificaciones",
+      "pagina": "SSR_GRADES_FINAL.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "ver mis notas",
+        "calificaciones finales",
+        "como me fue en el semestre",
+        "resultados del semestre",
+        "notas definitivas"
+      ],
+      "descripcion": "Consultar las notas finales del periodo",
+      "contacto": {
+        "area": "Registro académico",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "gestion-tramites",
+      "label": "Gestión de trámites",
+      "padre": "inicio",
+      "pagina": "SA_TRAMITES.GBL"
+    },
+    {
+      "id": "certificados",
+      "label": "Certificados",
+      "padre": "gestion-tramites",
+      "pagina": "SA_CERTIFICADOS.GBL"
+    },
+    {
+      "id": "certificados-estudio",
+      "label": "Certificados de estudio",
+      "padre": "certificados",
+      "pagina": "SA_CERT_ESTUDIO.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "constancia de estudio",
+        "papel de que estudio aqui",
+        "certificado de matricula",
+        "constancia de matricula",
+        "certificado estudiante activo"
+      ],
+      "descripcion": "Descargar el certificado que acredita que eres estudiante activo",
+      "contacto": {
+        "area": "Registro académico",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "certificado-notas",
+      "label": "Certificado de notas",
+      "padre": "certificados",
+      "pagina": "SA_CERT_NOTAS.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "certificado de calificaciones",
+        "constancia de notas",
+        "historial de notas"
+      ],
+      "descripcion": "Descargar el certificado con las notas obtenidas",
+      "contacto": {
+        "area": "Registro académico",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "paz-y-salvo",
+      "label": "Paz y salvo",
+      "padre": "certificados",
+      "pagina": null,
+      "es_objetivo": true,
+      "estado": "sin_permiso",
+      "sinonimos": [
+        "paz y salvo financiero",
+        "no debo nada"
+      ],
+      "descripcion": "Certificado de que no tienes deudas con la universidad",
+      "contacto": {
+        "area": "Financiera",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "matricula-academica",
+      "label": "Matrícula académica",
+      "padre": "inicio",
+      "pagina": "SSR_ACADEMIC_ENRL.GBL"
+    },
+    {
+      "id": "inscripcion-materias",
+      "label": "Inscripción de materias",
+      "padre": "matricula-academica",
+      "pagina": "SSR_SSENRL_CART.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "inscribir materias",
+        "matricular materias",
+        "registrar clases",
+        "meter materias",
+        "inscribir asignaturas"
+      ],
+      "descripcion": "Inscribir las materias del proximo periodo",
+      "contacto": {
+        "area": "Registro académico",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "finanzas",
+      "label": "Finanzas del estudiante",
+      "padre": "inicio",
+      "pagina": "SSF_STUDENT_FIN.GBL"
+    },
+    {
+      "id": "estado-cuenta",
+      "label": "Estado de cuenta",
+      "padre": "finanzas",
+      "pagina": "SSF_ACCOUNT.GBL"
+    },
+    {
+      "id": "pago-matricula",
+      "label": "Pago de matrícula",
+      "padre": "estado-cuenta",
+      "pagina": "SSF_PAYMENT.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "pagar el semestre",
+        "recibo de pago",
+        "factura de matricula",
+        "pagar matricula",
+        "cuanto debo pagar"
+      ],
+      "descripcion": "Consultar y pagar el valor de la matricula",
+      "contacto": {
+        "area": "Financiera",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "perfil",
+      "label": "Perfil",
+      "padre": "inicio",
+      "pagina": "HCSC_PROFILE.GBL"
+    },
+    {
+      "id": "datos-personales",
+      "label": "Datos personales",
+      "padre": "perfil",
+      "pagina": "HCSC_PERSONAL_DATA.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "cambiar mi direccion",
+        "actualizar telefono",
+        "mis datos",
+        "cambiar correo personal",
+        "actualizar informacion"
+      ],
+      "descripcion": "Ver o actualizar los datos personales del estudiante",
+      "contacto": {
+        "area": "Registro académico",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "biblioteca",
+      "label": "Biblioteca virtual",
+      "padre": "inicio",
+      "pagina": null,
+      "es_objetivo": true,
+      "estado": "no_implementado",
+      "sinonimos": [
+        "libros",
+        "buscar un libro",
+        "biblioteca",
+        "bases de datos"
+      ],
+      "descripcion": "Consultar libros y bases de datos de la biblioteca",
+      "contacto": {
+        "area": "Biblioteca",
+        "correo": "administracion@universidad.edu.co"
+      }
+    }
+  ]
+}

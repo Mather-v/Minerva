@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Minerva: permiso del micrófono</title>
+    <style>
+      body { font: 16px/1.5 system-ui, sans-serif; max-width: 520px; margin: 64px auto; padding: 0 20px; color: #1d1d1f; }
+      button { padding: 12px 18px; border: none; border-radius: 10px; background: #5b4bdb; color: #fff; font-size: 16px; cursor: pointer; }
+      .estado { margin-top: 16px; }
+    </style>
+  </head>
+  <body>
+    <h1>Permitir el micrófono</h1>
+    <p>
+      Minerva necesita el micrófono para escucharte. Tu voz se procesa
+      <strong>solo en tu equipo</strong>: no se envía a ningún servidor.
+    </p>
+    <button type="button" id="permitir">Permitir micrófono</button>
+    <p class="estado" id="estado" aria-live="polite"></p>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "name": "minerva",
+  "description": "Asistente open source que guía a los estudiantes por el campus virtual PeopleSoft resaltando la siguiente opción.",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "campus": "node campus-mock/server.mjs",
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "compile": "tsc --noEmit",
+    "postinstall": "wxt prepare && node scripts/preparar-librerias-voz.mjs && node scripts/preparar-wllama.mjs",
+    "test": "vitest run",
+    "modelo-voz": "node scripts/preparar-modelo-voz.mjs",
+    "grabacion-a-mapa": "node scripts/grabacion-a-mapa.mjs"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.8",
+    "adm-zip": "^0.6.1",
+    "tar": "^8.1.5",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  },
+  "dependencies": {
+    "@diffusionstudio/piper-wasm": "^1.0.0",
+    "@mintplex-labs/piper-tts-web": "^1.0.5",
+    "@wllama/wllama": "^4.0.0",
+    "mespeak": "^2.0.2",
+    "onnxruntime-web": "^1.31.1",
+    "vosk-browser": "^0.0.8"
+  }
+}

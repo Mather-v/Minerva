@@ -1,0 +1,856 @@
+{
+  "nota": "Mapa del campus real, armado con el modo grabación (diciembre de 2026). En el campus real el botón para volver a la página inicial dice \"Alumnos\". Los recuadros de inicio abren un menú a la izquierda (misma página técnica para todos, por eso se distinguen por el título).",
+  "volverAlInicio": {
+    "texto": "Alumnos"
+  },
+  "nodos": [
+    {
+      "id": "inicio",
+      "label": "Inicio (menú principal)",
+      "padre": null,
+      "pagina": "NUI_FRAMEWORK.PT_LANDINGPAGE.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "menu principal",
+        "principal",
+        "inicio",
+        "volver al inicio",
+        "ir al inicio",
+        "menu",
+        "pagina principal",
+        "pagina de inicio"
+      ],
+      "descripcion": "es el inicio del campus, con los recuadros de todas las opciones",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "progreso-academico",
+      "label": "Progreso Académico",
+      "padre": "inicio",
+      "pagina": "SAA_STUDENT_FL.SAA_MD_ACADPROG_FL.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "cuanto me falta para graduarme",
+        "avance de la carrera",
+        "porcentaje de la carrera",
+        "materias que me faltan",
+        "requisitos de grado"
+      ],
+      "descripcion": "muestra cuánto llevas de tu carrera y qué te falta",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "registros-academicos",
+      "label": "Registros Académicos",
+      "padre": "inicio",
+      "pagina": "SSR_STUDENT_ACAD_REC_FL.SSR_MD_ACAD_REC_FL.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "informacion academica",
+        "mi promedio",
+        "datos personales",
+        "mis datos",
+        "datos de contacto"
+      ],
+      "descripcion": "muestra tu información académica, tu promedio y tus datos de estudiante y de contacto",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "carne-digital",
+      "label": "Carné Digital Vigente",
+      "padre": "registros-academicos",
+      "pagina": "ETY_PARAM_TIPO_CARNET_MN.ETY_CARNE_DIG_CMP.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "carne digital",
+        "ver mi carne",
+        "carnet",
+        "carne virtual"
+      ],
+      "descripcion": "muestra tu carné de estudiante digital",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "autoservicio",
+      "label": "Autoservicio",
+      "padre": "carne-digital",
+      "pagina": null,
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "autoservicio",
+        "menu de autoservicio",
+        "auto servicio",
+        "menu clasico",
+        "todas las opciones"
+      ],
+      "descripcion": "es el menú grande con todas las opciones del estudiante: inscripciones, datos personales, evaluación docente, becas y más",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "cuenta-financiera",
+      "label": "Cuenta Financiera",
+      "padre": "inicio",
+      "pagina": "NUI_FRAMEWORK.PT_AGSTARTPAGE_NUI.GBL",
+      "titulo": "Cuenta Financiera"
+    },
+    {
+      "id": "recibo-pago",
+      "label": "Impresión Recibo Estudiante",
+      "padre": "cuenta-financiera",
+      "pagina": "SA_LEARNER_SERVICES.ETY_IMPREC_SS_GBL.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "pago de matricula",
+        "pagar la matricula",
+        "recibo de pago",
+        "recibo de matricula",
+        "imprimir recibo",
+        "pago en linea",
+        "cuanto debo",
+        "pagar el semestre"
+      ],
+      "descripcion": "ahí imprimes el recibo de matrícula o pagas en línea",
+      "contacto": {
+        "area": "Financiera",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "gestion-tramites",
+      "label": "Gestión de Trámites",
+      "padre": "inicio",
+      "pagina": "NUI_FRAMEWORK.PT_AGSTARTPAGE_NUI.GBL",
+      "titulo": "Gestión de Trámites"
+    },
+    {
+      "id": "peticion-tramite",
+      "label": "Petición de Trámite",
+      "padre": "gestion-tramites",
+      "pagina": "ETY_TRAMITES_MN.ETY_AUTO_TRAMITES.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "certificado",
+        "certificado de estudio",
+        "certificado de notas",
+        "constancia de estudio",
+        "constancia",
+        "solicitar un tramite",
+        "pedir un certificado",
+        "tramite de grado",
+        "diploma",
+        "homologacion",
+        "habilitacion"
+      ],
+      "descripcion": "ahí pides certificados, constancias y trámites de grado: eliges el tipo de trámite y pulsas Generar Solicitud",
+      "contacto": {
+        "area": "Admisiones y Registro",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "consulta-tramites",
+      "label": "Consulta Trámites Registrados",
+      "padre": "gestion-tramites",
+      "pagina": "ETY_TRAMITES_MN.ETY_BSQ_TRM_AUTO.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "estado de mi tramite",
+        "ver mis tramites",
+        "tramites solicitados",
+        "mis solicitudes",
+        "como va mi tramite",
+        "seguimiento de tramite",
+        "como va mi solicitud"
+      ],
+      "descripcion": "muestra los trámites que ya pediste y en qué van",
+      "contacto": {
+        "area": "Admisiones y Registro",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "gestion-clases",
+      "label": "Gestión de Clases",
+      "padre": "inicio",
+      "pagina": "NUI_FRAMEWORK.PT_AGSTARTPAGE_NUI.GBL",
+      "titulo": "Gestión de Clases"
+    },
+    {
+      "id": "mis-calificaciones",
+      "label": "Mis Calificaciones",
+      "padre": "gestion-clases",
+      "pagina": "ETY_NOTASAUTES_MNU.ETY_NOTASAUTES_GBL.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "ver mis notas",
+        "notas finales",
+        "notas parciales",
+        "mis notas",
+        "calificaciones",
+        "como me fue",
+        "fallas",
+        "nota final",
+        "notas del semestre",
+        "mis notas del semestre"
+      ],
+      "descripcion": "muestra tus notas parciales y finales y tus fallas de cada materia",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "inscribir-asignatura",
+      "label": "Inscribir Asignatura",
+      "padre": "gestion-clases",
+      "pagina": "SA_LEARNER_SERVICES.SSR_SSENRL_CART.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "inscripcion de materias",
+        "inscribir materias",
+        "matricular materias",
+        "inscribirme",
+        "agregar materias",
+        "meter materias"
+      ],
+      "descripcion": "ahí inscribes las materias del semestre",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "carrito-inscripcion",
+      "label": "Carrito de Inscripción",
+      "padre": "gestion-clases",
+      "pagina": "SA_LEARNER_SERVICES_2.SSR_SSENRL_CART.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "carrito",
+        "materias guardadas",
+        "carrito de compras"
+      ],
+      "descripcion": "guarda las materias que piensas inscribir antes de confirmarlas",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "cancelar-asignatura",
+      "label": "Cancelación de Asignatura",
+      "padre": "gestion-clases",
+      "pagina": "SA_LEARNER_SERVICES.SSR_SSENRL_DROP.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "cancelar una materia",
+        "retirar materia",
+        "dar de baja una clase",
+        "quitar una materia"
+      ],
+      "descripcion": "ahí cancelas una materia inscrita",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "horario-semanal",
+      "label": "Mi Horario Semanal",
+      "padre": "gestion-clases",
+      "pagina": "SA_LEARNER_SERVICES.SSR_SSENRL_SCHD_W.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "mi horario",
+        "horario de clases",
+        "a que hora tengo clase",
+        "horario de la semana"
+      ],
+      "descripcion": "muestra tus clases de la semana por día y hora",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "lista-clases",
+      "label": "Mi Lista de Clases",
+      "padre": "gestion-clases",
+      "pagina": "SA_LEARNER_SERVICES.SSR_SSENRL_LIST.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "mis clases",
+        "materias inscritas",
+        "que materias tengo",
+        "lista de materias"
+      ],
+      "descripcion": "muestra las materias que tienes inscritas",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "citas-inscripcion",
+      "label": "Mis Citas de Inscripción",
+      "padre": "gestion-clases",
+      "pagina": "SA_LEARNER_SERVICES.SSR_SSENRL_APPT.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "cuando me toca inscribir",
+        "cita de inscripcion",
+        "fecha de inscripcion",
+        "turno de inscripcion"
+      ],
+      "descripcion": "muestra el día y la hora en que puedes inscribir materias",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "materias-sin-reconocer",
+      "label": "Agregar Materias sin Reconocer",
+      "padre": "gestion-clases",
+      "pagina": "ETY_ADDMAT_MNU.ETY_ADDMAT_GBL.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "materia sin reconocer",
+        "materia que no aparece",
+        "agregar materia que no sale"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "planificador",
+      "label": "Planificador",
+      "padre": "gestion-clases",
+      "pagina": "SA_LEARNER_SERVICES.SSS_MY_PLANNER.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "planificar materias",
+        "planear el semestre",
+        "mi planificador"
+      ],
+      "descripcion": "te deja planear qué materias ver en los próximos semestres",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "catalogo-cursos",
+      "label": "Búsqueda en Catálogo de Cursos",
+      "padre": "gestion-clases",
+      "pagina": "SA_LEARNER_SERVICES.SSS_BROWSE_CATLG_P.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "buscar un curso",
+        "catalogo de materias",
+        "que materias hay",
+        "buscar materias"
+      ],
+      "descripcion": "muestra todas las materias que ofrece la universidad",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "plan-academico",
+      "label": "Mi Plan Académico",
+      "padre": "gestion-clases",
+      "pagina": "SA_LEARNER_SERVICES.SAA_SS_DPR_ADB.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "plan de estudios",
+        "pensum",
+        "malla curricular",
+        "condiciones academicas"
+      ],
+      "descripcion": "muestra tu plan de estudios y qué materias ya cumpliste",
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "bienestar",
+      "label": "Bienestar Universitario",
+      "padre": "inicio",
+      "pagina": "NUI_FRAMEWORK.PT_AGSTARTPAGE_NUI.GBL",
+      "titulo": "Bienestar Universitario"
+    },
+    {
+      "id": "convocatorias",
+      "label": "Aplicar a Convocatoria",
+      "padre": "bienestar",
+      "pagina": "ETY_APLI_CONV_MNU.ETY_APLI_CONV_COMP.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "convocatoria",
+        "becas",
+        "aplicar a una beca",
+        "apoyo economico",
+        "subsidio"
+      ],
+      "descripcion": "ahí aplicas a las convocatorias de becas y apoyos de Bienestar",
+      "contacto": {
+        "area": "Bienestar Universitario",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "eventos",
+      "label": "Inscripción a Eventos",
+      "padre": "bienestar",
+      "pagina": "UCA_PROCESOS_SR_MNU.UCA_INS_EVE_CMP.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "inscribirme a un evento",
+        "eventos",
+        "actividades de bienestar",
+        "talleres",
+        "cursos de bienestar"
+      ],
+      "descripcion": "ahí te inscribes a eventos y actividades",
+      "contacto": {
+        "area": "Bienestar Universitario",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "centro-evaluacion",
+      "label": "Centro de Evaluación",
+      "padre": "autoservicio",
+      "pagina": "ETY_EVAL_AUT_MDEV_MNU.ETY_EVAINS_AUT_CMP.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "evaluacion docente",
+        "evaluar a los profesores",
+        "evaluar docentes",
+        "calificar profesores",
+        "encuesta docente"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí evalúas a tus profesores"
+    },
+    {
+      "id": "evaluacion-estudiante",
+      "label": "Evaluación Estudiante",
+      "padre": "autoservicio",
+      "pagina": "ETY_EVAL_AUT_MDEV_MNU.ETY_EVACUR_AUT_CMP.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "autoevaluacion",
+        "evaluacion del estudiante",
+        "evaluar el curso",
+        "evaluar al director de programa"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí respondes la evaluación del estudiante y la del director de programa"
+    },
+    {
+      "id": "resultado-encuesta",
+      "label": "Resultado Encuesta",
+      "padre": "autoservicio",
+      "pagina": "UCA_MNU_FL.UC_SURVEY_RESPONSE.GBL",
+      "es_objetivo": true,
+      "estado": "sin_permiso",
+      "sinonimos": [
+        "resultados de la evaluacion docente",
+        "resultado de la encuesta"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "ae-busqueda-clases",
+      "label": "Búsqueda Clases/Expl Catálogo",
+      "padre": "autoservicio",
+      "pagina": null
+    },
+    {
+      "id": "buscar-clases",
+      "label": "Búsqueda Clase/Navegación Ctlg",
+      "padre": "ae-busqueda-clases",
+      "pagina": "SA_LEARNER_SERVICES.CLASS_SEARCH.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "buscar clases",
+        "grupos disponibles",
+        "horarios de una materia",
+        "cupos de una materia",
+        "buscar grupo"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí buscas los grupos y horarios que se abren de cada materia"
+    },
+    {
+      "id": "ae-inscripciones",
+      "label": "Inscripciones",
+      "padre": "autoservicio",
+      "pagina": null
+    },
+    {
+      "id": "calificaciones-oficiales",
+      "label": "Mis Calificaciones",
+      "padre": "ae-inscripciones",
+      "pagina": "SA_LEARNER_SERVICES.SSR_SSENRL_GRADE.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "calificaciones oficiales",
+        "notas oficiales",
+        "notas por semestre",
+        "notas de semestres anteriores",
+        "promedio del semestre"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "muestra las notas oficiales de cada semestre"
+    },
+    {
+      "id": "mis-actividades",
+      "label": "Mis Actividades",
+      "padre": "ae-inscripciones",
+      "pagina": "SA_LEARNER_SERVICES.SS_LAM_STD_GR_LST.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "mis actividades",
+        "actividades de clase"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "mis-objetivos",
+      "label": "Mis Objetivos",
+      "padre": "ae-inscripciones",
+      "pagina": "SA_LEARNER_SERVICES_2.SS_SR_MILESTONES.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "mis objetivos",
+        "hitos",
+        "requisitos pendientes"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      }
+    },
+    {
+      "id": "ae-datos-personales",
+      "label": "Datos Personales en Campus",
+      "padre": "autoservicio",
+      "pagina": null
+    },
+    {
+      "id": "datos-personales-alumno",
+      "label": "Datos Personales Alumno",
+      "padre": "ae-datos-personales",
+      "pagina": "ETY_DAT_PERS_AUT_MNU.ETY_DAT_PERS_AUTO.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "actualizar mis datos",
+        "actualizar datos personales",
+        "datos personales del alumno",
+        "cambiar mis datos"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí actualizas tus datos personales"
+    },
+    {
+      "id": "telefonos",
+      "label": "Números de Teléfono",
+      "padre": "ae-datos-personales",
+      "pagina": "CC_PORTFOLIO.SS_CC_PERS_PHONE.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "cambiar mi telefono",
+        "cambiar mi celular",
+        "cambiar mi numero",
+        "actualizar telefono",
+        "numero de celular"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí cambias tus números de teléfono"
+    },
+    {
+      "id": "correos",
+      "label": "Direcciones de Correo-E",
+      "padre": "ae-datos-personales",
+      "pagina": "CC_PORTFOLIO.SS_CC_EMAIL_ADDR.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "cambiar mi correo",
+        "correo personal",
+        "actualizar correo",
+        "email"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí cambias tus correos"
+    },
+    {
+      "id": "direcciones",
+      "label": "Direcciones",
+      "padre": "ae-datos-personales",
+      "pagina": "CC_PORTFOLIO.SS_CC_ADDRESSES.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "cambiar mi direccion",
+        "direccion de la casa",
+        "donde vivo",
+        "actualizar direccion"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí cambias tu dirección"
+    },
+    {
+      "id": "contactos-emergencia",
+      "label": "Contactos de Emergencia",
+      "padre": "ae-datos-personales",
+      "pagina": "CC_PORTFOLIO.SS_CC_EMERG_CNTCT.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "contacto de emergencia",
+        "acudiente",
+        "a quien llamar en emergencia"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí registras a quién llamar en una emergencia"
+    },
+    {
+      "id": "ae-registros",
+      "label": "Registros Académicos",
+      "padre": "autoservicio",
+      "pagina": null
+    },
+    {
+      "id": "historial-cursos",
+      "label": "Mi Historial de Cursos",
+      "padre": "ae-registros",
+      "pagina": "SA_LEARNER_SERVICES.SSS_MY_CRSEHIST.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "historial de cursos",
+        "materias que ya vi",
+        "materias aprobadas",
+        "historial academico"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "muestra todas las materias que has cursado"
+    },
+    {
+      "id": "ae-convalidaciones",
+      "label": "Convalidaciones",
+      "padre": "autoservicio",
+      "pagina": null
+    },
+    {
+      "id": "convalidaciones",
+      "label": "Informe de Convalidaciones",
+      "padre": "ae-convalidaciones",
+      "pagina": "SA_LEARNER_SERVICES.SS_TRCR_RPT.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "convalidaciones",
+        "materias convalidadas",
+        "informe de convalidacion"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "muestra las materias que te convalidaron"
+    },
+    {
+      "id": "ae-busqueda",
+      "label": "Búsqueda",
+      "padre": "autoservicio",
+      "pagina": null
+    },
+    {
+      "id": "buscar-profesores",
+      "label": "Búsqueda de Profesores",
+      "padre": "ae-busqueda",
+      "pagina": "SA_ES_SRCHREC_OVRD.SSR_FIND_INSTR.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "buscar un profesor",
+        "buscar docente",
+        "quien es mi profesor"
+      ],
+      "contacto": {
+        "area": "Administración",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí buscas profesores por nombre"
+    },
+    {
+      "id": "ae-promocion",
+      "label": "Promoción Socioeconómica",
+      "padre": "autoservicio",
+      "pagina": null
+    },
+    {
+      "id": "ae-becas-alimentacion",
+      "label": "Becas de Alimentación",
+      "padre": "ae-promocion",
+      "pagina": null
+    },
+    {
+      "id": "form-becas-alimentacion",
+      "label": "Consulta Formulario Est",
+      "padre": "ae-becas-alimentacion",
+      "pagina": "ETY_FORINSC_SUB_ALIM_MNU.ETY_F_INSUBAL1_CMP.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "becas de alimentacion",
+        "subsidio de alimentacion",
+        "almuerzo subsidiado",
+        "formulario de alimentacion"
+      ],
+      "contacto": {
+        "area": "Bienestar Universitario",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí consultas tu formulario de becas de alimentación"
+    },
+    {
+      "id": "ae-becas-compensacion",
+      "label": "Becas de Compensación",
+      "padre": "ae-promocion",
+      "pagina": null
+    },
+    {
+      "id": "form-becas-compensacion",
+      "label": "Consulta Formulario",
+      "padre": "ae-becas-compensacion",
+      "pagina": "ETY_FEM_BEC_MNU.ETY_FRM_BEC_PNL.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "becas de compensacion",
+        "beca de compensacion",
+        "formulario de becas"
+      ],
+      "contacto": {
+        "area": "Bienestar Universitario",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí consultas tu formulario de becas de compensación"
+    },
+    {
+      "id": "ae-residencias",
+      "label": "Residencias Estudiantiles",
+      "padre": "ae-promocion",
+      "pagina": null
+    },
+    {
+      "id": "form-residencias",
+      "label": "Consulta Formulario Est",
+      "padre": "ae-residencias",
+      "pagina": "ETY_RES_UNIV_MNU.ETY_FRM_RES1_PNL.GBL",
+      "es_objetivo": true,
+      "estado": "disponible",
+      "sinonimos": [
+        "residencias",
+        "residencias estudiantiles",
+        "vivienda universitaria",
+        "donde vivir"
+      ],
+      "contacto": {
+        "area": "Bienestar Universitario",
+        "correo": "administracion@universidad.edu.co"
+      },
+      "descripcion": "ahí consultas tu formulario de residencias estudiantiles"
+    }
+  ]
+}

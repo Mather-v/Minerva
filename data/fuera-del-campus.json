@@ -1,0 +1,94 @@
+{
+  "nota": "Temas de la universidad que NO están en el campus virtual. Si la frase se parece más a estos ejemplos que a las opciones del mapa, Minerva lo dice en vez de adivinar. Para enseñarle frases nuevas, agrégalas aquí.",
+  "respuesta": "Eso es de la universidad, pero no está en el campus virtual, así que no puedo guiarte.",
+  "contacto": {
+    "area": "Administración",
+    "correo": "administracion@universidad.edu.co"
+  },
+  "temas": [
+    {
+      "id": "cafeteria",
+      "tema": "Cafetería y comida",
+      "frases": [
+        "a que hora abre la cafeteria",
+        "donde puedo almorzar",
+        "menu del restaurante",
+        "venden comida en la universidad",
+        "precio del almuerzo"
+      ]
+    },
+    {
+      "id": "parqueadero",
+      "tema": "Parqueadero y transporte",
+      "frases": [
+        "donde parqueo la moto",
+        "hay parqueadero para carros",
+        "ruta del bus de la universidad",
+        "como llego a la sede"
+      ]
+    },
+    {
+      "id": "bienestar",
+      "tema": "Bienestar universitario",
+      "frases": [
+        "cita con psicologia",
+        "me siento mal necesito hablar con alguien",
+        "enfermeria de la universidad",
+        "hablar con un psicologo"
+      ]
+    },
+    {
+      "id": "deportes",
+      "tema": "Deportes y cultura",
+      "frases": [
+        "horario del gimnasio",
+        "inscribirme al equipo de futbol",
+        "clases de baile",
+        "grupos culturales",
+        "torneo deportivo"
+      ]
+    },
+    {
+      "id": "instalaciones",
+      "tema": "Salones e instalaciones",
+      "frases": [
+        "donde queda el salon",
+        "en que bloque es mi clase",
+        "no hay wifi en el salon",
+        "clave del wifi",
+        "prestamo de computadores en sala"
+      ]
+    },
+    {
+      "id": "carne",
+      "tema": "Carné y atención presencial",
+      "frases": [
+        "perdi el carne",
+        "horario de atencion en ventanilla",
+        "a que hora atienden en secretaria",
+        "carne fisico",
+        "duplicado del carne"
+      ]
+    },
+    {
+      "id": "profesores",
+      "tema": "Profesores y clases",
+      "frases": [
+        "correo de mi profesor",
+        "el profesor no vino a clase",
+        "cuando es el parcial",
+        "horario de asesorias del docente"
+      ]
+    },
+    {
+      "id": "eventos",
+      "tema": "Eventos y grados",
+      "frases": [
+        "cuando es la ceremonia de grado",
+        "fiesta de bienvenida",
+        "toga para el grado",
+        "fecha de los grados"
+      ]
+    }
+  ]
+}

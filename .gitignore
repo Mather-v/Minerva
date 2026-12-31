@@ -1,0 +1,31 @@
+# Dependencias (se reinstalan con npm install)
+node_modules/
+
+# Archivos que genera WXT
+.output/
+.wxt/
+
+# Registros y configuración local del navegador de pruebas
+*.log
+web-ext.config.ts
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Variables de entorno (por si alguna vez se usan)
+.env
+.env.*
+
+# Archivos de voz generados (npm install y npm run modelo-voz los crean)
+public/vosk-worker.js
+public/mespeak/
+public/vosk/
+public/wllama/
+public/piper/
+
+# Grabaciones del campus (pueden tener datos personales): no se suben a GitHub
+minerva-grabacion*.json
+data/campus-borrador.json
